@@ -370,3 +370,10 @@ compress_html:
   clippings: all
   ignore:
     envs: development
+
+
+# sitemap ignore
+sitemap:
+  exclude:
+    - "google74030740319aa5cc.html"
+    - "googleb69c86ccb23f45e8.html"

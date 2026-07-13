@@ -12,7 +12,7 @@ main:
     url: /about/
 
   - title: "Publications"
-    url: /research/
+    url: /publications/
 
   - title: "Conference Presentations"
     url: /presentations/
