@@ -36,10 +36,10 @@ reading outcomes. *Scientific Studies of Reading*, 1–25. [[DOI](https://doi.or
 <!-- **Abstract**:  -->
 
 ### Under Review
-* **Xu, Y.**, & Erbeli, F. (revise & resubmit). Long-term effects of reading instruction on reading outcomes: A meta-analysis. 
+* **Xu, Y.**, Erbeli, F., Marek, K., Li, P., & Lee-Cobbins, A. (under review). Characteristics of students with specific learning disabilities in special education research: A systematic review.
 
-* Stalega, M. V., Erbeli, F., **Xu, Y.**, & Kearns, D. M. (revise & resubmit). Optimizing time in isolated phonemic awareness instruction: A meta-analysis of cumulative dosage for improved reading outcomes.
+* **Xu, Y.**, & Erbeli, F. (revise & resubmit). Long-term effects of reading instruction on reading outcomes: A meta-analysis. 
 
 * Maddock, J. E., Yeh, S., & **Xu, Y.** (revise & resubmit). Development and validation of scales of perceived environment and social support to time spent in nature (TSN). 
 
-* Erbeli, F., & **Xu, Y.** (under review). Machine learning for causal inference in child psychology: The effect of using letters in phonemic awareness instruction on reading outcomes. 
+* Erbeli, F., & **Xu, Y.** (revise & resubmit). Machine learning for causal inference in child psychology: The effect of using letters in phonemic awareness instruction on reading outcomes. 
